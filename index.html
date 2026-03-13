@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的个人博客 | 前端学习成长记录</title>
+    <meta name="description" content="一个前端新人的个人博客，记录学习、项目、生活与代码成长。" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<section class="hero-screen">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1>欢迎来到我的个人小站</h1>
+        <p>记录我的前端学习、项目实践与生活碎片</p>
+    </div>
+    <a href="#main-content" class="scroll-down" aria-label="向下滚动查看内容">⌄</a>
+</section>
+
+<nav>
+    <div class="nav-inner">
+        <a href="#intro-cards">成长卡片</a>
+        <a href="#blog">博客文章</a>
+        <a href="#projects">项目展示</a>
+        <a href="#notes">碎碎念</a>
+        <a href="#contact">联系我</a>
+    </div>
+</nav>
+
+<main id="main-content">
+    <section id="intro-cards" class="carousel-section">
+        <div class="carousel-top">
+            <div>
+                <h2>成长卡片</h2>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-btn" id="prevBtn">← 上一页</button>
+                <button class="carousel-btn" id="nextBtn">下一页 →</button>
+            </div>
+        </div>
+
+        <div class="carousel-shell">
+            <div class="carousel-track" id="carouselTrack">
+                <article class="info-card">
+                    <span class="card-kicker">01 · 关于我</span>
+                    <h3>你好，我是一名前端新手</h3>
+                    <p>
+                        我搭建这个网站，不是为了假装自己已经很厉害，而是想把成长过程完整地记录下来。
+                        现在的我还在一点点学习页面结构、样式、交互和部署，
+                        但我已经开始认真对待“把想法变成网页”这件事。
+                    </p>
+                    <p>
+                        我更希望这个网站像一块长期更新的电子公告板：不完美，但真实；不宏大，但持续生长。
+                    </p>
+                    <div class="quote-box">
+                        我现在还在起步阶段，但每次更新这个网站，都像是在给未来的自己留下一张路标。
+                    </div>
+                </article>
+
+                <article class="info-card">
+                    <span class="card-kicker">02 · 我正在学习</span>
+                    <h3>先把前端基础踩稳，再谈升级宇宙飞船</h3>
+                    <ul>
+                        <li>HTML 语义化与页面结构</li>
+                        <li>CSS 布局、响应式设计、动画效果</li>
+                        <li>JavaScript 基础与 DOM 操作</li>
+                        <li>用 AI 辅助部署与静态托管</li>
+                        <li>通过小项目积累真实经验</li>
+                    </ul>
+                </article>
+
+                <article class="info-card">
+                    <span class="card-kicker">03 · 网站用途</span>
+                    <h3>这是我的成长记录站，不是赛博简历样板间</h3>
+                    <ul>
+                        <li>记录学习笔记和踩坑过程</li>
+                        <li>展示自己做过的小项目</li>
+                        <li>沉淀前端成长轨迹</li>
+                        <li>保留一些带人味的日常碎片</li>
+                        <li>作为自己的长期数字花园</li>
+                    </ul>
+                    <p>
+                        以后这里也许会慢慢扩展，但现在最重要的是：持续更新，而不是一次性堆太多复杂功能。
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <span class="card-kicker">04 · 学习时间线</span>
+                    <h3>从“会看网页”到“能做网页”</h3>
+                    <div class="timeline-mini">
+                        <div class="timeline-mini-item">
+                            <strong>开始接触前端开发</strong>
+                            <span>2026.3.11</span>
+                            <p>从最基础的 HTML 和 CSS 开始，第一次尝试搭建简单的静态页面。</p>
+                        </div>
+                        <div class="timeline-mini-item">
+                            <strong>用 AI 搭建个人网站</strong>
+                            <span>2026.3.13</span>
+                            <p>开始思考“先做静态记录站，再逐步升级功能”的路线，让网站更适合当前阶段。</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <div class="carousel-dots" id="carouselDots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+            <span class="dot" data-index="3"></span>
+        </div>
+    </section>
+
+    <section id="blog">
+        <h2>博客文章</h2>
+        <div class="cards">
+            <article class="blog-post">
+                <h3>我为什么想学前端</h3>
+                <div class="meta">分类：成长记录</div>
+                <p>
+                    刚开始接触前端时，我最吸引的一点是：写下代码，页面立刻就会发生变化。
+                    这种“所见即所得”的反馈很直接，也很有成就感。
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>项目展示</h2>
+        <div class="cards">
+            <div class="project-card">
+                <h3>个人博客主页</h3>
+                <p>
+                    这是我目前最完整的一个前端练习项目。包含全屏欢迎封面、
+                    运行时间统计、卡片轮播、分区内容展示等功能，定位是我的个人成长记录站。
+                </p>
+                <div class="tag-list">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">静态部署</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/2985029009/0313" target="_blank">GitHub 仓库</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="notes">
+        <h2>碎碎念</h2>
+        <div class="cards">
+            <div class="note-item">
+                <h3>日志 01</h3>
+                <p>今天把首页改成了先看整屏封面，再向下滚动查看内容，层次清楚了很多。</p>
+            </div>
+            <div class="note-item">
+                <h3>日志 02</h3>
+                <p>有时候页面不需要太多特效，安静一点，反而更耐看。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>联系我</h2>
+        <p>
+            如果你也在学习前端，或者刚好路过这个小站，欢迎看看我的记录。
+            等以后内容更多了，这里也会慢慢扩展。
+        </p>
+        <div class="contact-links">
+            <a href="https://github.com/2985029009" target="_blank">GitHub</a>
+            <a href="mailto:2985029009@qq.com">邮箱</a>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div>🌟 这个小站已经在浩瀚的宇宙中运行了：</div>
+        <span id="uptime-clock">计算中...</span>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
